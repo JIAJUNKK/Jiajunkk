@@ -1,82 +1,120 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Cutive&weight=900&pause=1000&color=A2D2FB&center=true&vCenter=true&random=false&width=435&lines=Hi+there+%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8F++It's+Jia+Jun+here+!" alt="Typing SVG" /></a>
-</h1>
+<div align="center">
 
-<p align="center"> 
-  <samp>
-    <br>
-    「 Software Engineer | Full Stack Developer 」
-    <br>
-    <br>
-  </samp>
+  <sub>SOFTWARE ENGINEER / FULL STACK DEVELOPER</sub>
+
+  <h1>Jia Jun Kong.</h1>
+
+  <a href="https://www.jiajunkong.com/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=A2D2FB&center=true&vCenter=true&width=480&lines=Building+digital+experiences.;Developing+scalable+applications.;Turning+ideas+into+solutions." alt="Typing SVG" />
+  </a>
+
+  <br>
+
+  <a href="https://www.jiajunkong.com/">
+    <img src="https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=googlechrome&logoColor=A2D2FB" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/jiajunkk/">
+    <img src="https://img.shields.io/badge/LinkedIn-252525?style=for-the-badge&logo=linkedin&logoColor=A2D2FB" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:projects@jiajunkong.com">
+    <img src="https://img.shields.io/badge/Email-252525?style=for-the-badge&logo=gmail&logoColor=A2D2FB" alt="Email"/>
+  </a>
+  <a href="https://instagram.com/jiajunkk">
+    <img src="https://img.shields.io/badge/Instagram-252525?style=for-the-badge&logo=instagram&logoColor=A2D2FB" alt="Instagram"/>
+  </a>
+
+</div>
+
+<br>
+
+---
+
+<sub>01 / ABOUT</sub>
+
+## A little about me.
+
+I'm a software engineer focused on full-stack development,
+system integrations and automation.
+
+I turn complex problems into practical and maintainable solutions with 
+clean architecture and automations.
+
+- Full-stack web and application development
+- API development and system integrations
+- Workflow automation and data pipelines
+- E-commerce and content management systems
+
+Explore my work at **[jiajunkong.com](https://www.jiajunkong.com/)**.
+
+<br>
+
+---
+
+<sub>02 / TECHNOLOGIES</sub>
+
+## Tools I work with.
+
+### Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-252525?style=for-the-badge&logo=javascript&logoColor=A2D2FB)
+![TypeScript](https://img.shields.io/badge/TypeScript-252525?style=for-the-badge&logo=typescript&logoColor=A2D2FB)
+![PHP](https://img.shields.io/badge/PHP-252525?style=for-the-badge&logo=php&logoColor=A2D2FB)
+![Python](https://img.shields.io/badge/Python-252525?style=for-the-badge&logo=python&logoColor=A2D2FB)
+![Java](https://img.shields.io/badge/Java-252525?style=for-the-badge&logo=openjdk&logoColor=A2D2FB)
+![C](https://img.shields.io/badge/C-252525?style=for-the-badge&logo=c&logoColor=A2D2FB)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-252525?style=for-the-badge&logo=react&logoColor=A2D2FB)
+![React Native](https://img.shields.io/badge/React_Native-252525?style=for-the-badge&logo=react&logoColor=A2D2FB)
+![Vue.js](https://img.shields.io/badge/Vue.js-252525?style=for-the-badge&logo=vuedotjs&logoColor=A2D2FB)
+![Angular](https://img.shields.io/badge/Angular-252525?style=for-the-badge&logo=angular&logoColor=A2D2FB)
+![HTML5](https://img.shields.io/badge/HTML5-252525?style=for-the-badge&logo=html5&logoColor=A2D2FB)
+![CSS3](https://img.shields.io/badge/CSS3-252525?style=for-the-badge&logo=css3&logoColor=A2D2FB)
+![Sass](https://img.shields.io/badge/Sass-252525?style=for-the-badge&logo=sass&logoColor=A2D2FB)
+
+### Backend & Databases
+
+![Node.js](https://img.shields.io/badge/Node.js-252525?style=for-the-badge&logo=nodedotjs&logoColor=A2D2FB)
+![Express.js](https://img.shields.io/badge/Express.js-252525?style=for-the-badge&logo=express&logoColor=A2D2FB)
+![WordPress](https://img.shields.io/badge/WordPress-252525?style=for-the-badge&logo=wordpress&logoColor=A2D2FB)
+![MongoDB](https://img.shields.io/badge/MongoDB-252525?style=for-the-badge&logo=mongodb&logoColor=A2D2FB)
+![MySQL](https://img.shields.io/badge/MySQL-252525?style=for-the-badge&logo=mysql&logoColor=A2D2FB)
+![Firebase](https://img.shields.io/badge/Firebase-252525?style=for-the-badge&logo=firebase&logoColor=A2D2FB)
+
+### Infrastructure & Automation
+
+![Docker](https://img.shields.io/badge/Docker-252525?style=for-the-badge&logo=docker&logoColor=A2D2FB)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-252525?style=for-the-badge&logo=cloudflare&logoColor=A2D2FB)
+![n8n](https://img.shields.io/badge/n8n-252525?style=for-the-badge&logo=n8n&logoColor=A2D2FB)
+![Airbyte](https://img.shields.io/badge/Airbyte-252525?style=for-the-badge&logo=airbyte&logoColor=A2D2FB)
+![Git](https://img.shields.io/badge/Git-252525?style=for-the-badge&logo=git&logoColor=A2D2FB)
+
+<br>
+
+---
+
+<sub>03 / ACTIVITY</sub>
+
+## GitHub Statistics.
+<p align="left">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jiajunkk&layout=compact&hide_border=true&bg_color=252525&title_color=A2D2FB&text_color=E5E5E5" alt="Top Languages" />
 </p>
 
-<p align="center">
- <a href="www.linkedin.com/in/jiajunkk" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="jiajunkk"/>
- </a>
- <a href="https://instagram.com/jiajunkk" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-fe4164?style=for-the-badge&logo=instagram&logoColor=white" alt="jiajunkk" />
- </a> 
-</p>
+<br>
 
-</br>
-<hr/>
-</br>
+---
 
-# ✨ About me 
-✉️ &emsp; Reach me at <a href="mailto:kongjiajun040103@gmail.com">kongjiajun040103@gmail.com</a><br>
+<div align="center">
 
-</br>
-<hr/>
-<br/>
+  <h3>Let's build something together.</h3>
 
-# ⌨️ Tech Stack
-![Javascript](https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
-![Typescript](https://shields.io/badge/TypeScript-3178C6?logo=TypeScript&logoColor=FFF&style=flat-square)
-![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Nodejs](https://img.shields.io/badge/Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![MySql](https://img.shields.io/badge/mysql-4479A1?style=flat&logo=mysql&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
+  <a href="https://www.jiajunkong.com/">jiajunkong.com</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:projects@jiajunkong.com">Get in touch</a>
 
-</br>
-<hr/>
-<br/>
+  <br><br>
 
-| # | 📈 Top Repositories 
-|:-:|     :---:    
-| 1 | [7Mantap](https://github.com/JIAJUNKK/7Mantap)
-| 2 | [HealthBuddy](https://github.com/JIAJUNKK/HealthBuddy)
-| 3 | [Instagram Follower Tracker](https://github.com/JIAJUNKK/people_unfollowing_on_instagram)
-| 4 | [JiaJun's Portfolio](https://github.com/JIAJUNKK/jiajun-portfolio)
+  <sub>JiaJun Kong.</sub>
 
-<h1 align="left">
-  <a href="https://github.com/JIAJUNKK?tab=repositories" target="_blank"><img alt="All Repositories" title="All Repositories" src="https://img.shields.io/badge/-All%20Repos-2962FF?style=for-the-badge&logo=koding&logoColor=white"/></a>
-</h1>
-
-</br>
-<hr/>
-<br/>
-
-# 📊 GitHub Statistics
-<a href="https://github.com/JIAJUNKK"><img alt="Jiajun's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiajunkk&theme=default&show_icons=true&hide_border=true&layout=compact" height="70%" width="49.5%"/></a>
-  
-
-
-
-
-
-
+</div>
